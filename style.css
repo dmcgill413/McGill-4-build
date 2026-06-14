@@ -51,6 +51,12 @@ nav a{
     font-weight: bold;
     color: #333;
 }
+/*main list*/
+main ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
 /*Card Row*/
 .card-row{
     display: flex;
@@ -64,7 +70,7 @@ nav a{
     box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 /*Table breakpoint*/
-@media (min-width: 900px){
+@media (min-width: 600px){
     body{
         grid-template-columns: 200px 1fr;
         grid-template-areas:
@@ -76,4 +82,9 @@ nav a{
         flex-direction: column;
         align-items: flex-start;
     }
+}
+img{
+    display: block;
+    grid-template-columns: 1fr;
+    padding: 1rem;
 }
